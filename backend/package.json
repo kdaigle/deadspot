@@ -1,0 +1,18 @@
+{
+  "name": "deadspot-backend",
+  "version": "1.0.0",
+  "description": "Network Performance Tracker Backend",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate": "wrangler d1 execute deadspot-db --file=./migrations/001_initial_schema.sql"
+  },
+  "keywords": ["cloudflare", "workers", "network", "speedtest"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
